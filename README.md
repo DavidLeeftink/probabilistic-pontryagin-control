@@ -1,4 +1,4 @@
 # probabilistic-pontryagin-control
-Code repository accompanying the paper 'Probabilistic Pontryagin’s Maximum Principle for Continuous-Time Model-Based Reinforcement Learning'.
+Code repository accompanying the paper 'Optimal Control of Probabilistic Dynamics Models via Mean Hamiltonian Minimization'.
 
 Based on Python/JAX.
